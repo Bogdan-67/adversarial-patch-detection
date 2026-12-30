@@ -10,11 +10,11 @@ The submitted defense uses an ImageNet-pretrained ResNet18 with its final fully 
 backend/code/          Course benchmark data loading and patch rendering
 patches/               Local gradient, evasive, and teacher-like patch arrays
 student/
-  blank_extended.py    Full training implementation and augmentations
-  train_d05.py         From-scratch training and checkpoint export
-  eval_d05.py          Local evaluation using the platform inference path
+  blank_extended.py    Training-only classifier and augmentations
+  train.py             From-scratch training and checkpoint export
+  eval.py              Local evaluation using the platform inference path
 submission/
-  blank.py             Final classifier refinement implementation
+  blank.py             Platform interface and final-head refinement
   model.pt             Ready-to-use submitted checkpoint
   report.json          Historical development and regression measurements
 weights/               Local ImageNet ResNet18 initialization
@@ -40,7 +40,7 @@ The requirements use the CPU builds of PyTorch and torchvision. No CUDA installa
 This command loads `submission/model.pt` with `strict=True`, renders each patch family with the official benchmark renderer, and evaluates the resulting images:
 
 ```bash
-python student/eval_d05.py \
+python student/eval.py \
   --patch gradient=patches/grad_patches.npz \
   --patch evasive_r1=patches/evasive_r1.npz \
   --patch evasive_r2=patches/evasive_r2.npz \
@@ -70,7 +70,7 @@ Useful options:
 
 ```bash
 mkdir -p artifacts
-python student/train_d05.py \
+python student/train.py \
   --grad-patches patches/grad_patches_all.npz \
   --pretrained weights/resnet18_imagenet.pth \
   --epochs 10 \
@@ -101,6 +101,8 @@ Upload these two files together:
 submission/blank.py
 submission/model.pt
 ```
+
+These two files form the complete deployable solution. The `student/` directory contains local training and evaluation tools.
 
 The checkpoint uses the `state-dict-v1` container and a ResNet18 architecture with one output logit. The platform loads it using `_build_resnet18(pretrained=False)` and `strict=True`; it does not call `fit`.
 

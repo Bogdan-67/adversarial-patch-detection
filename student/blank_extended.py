@@ -4,18 +4,18 @@ import numpy as np
 import torch
 import torch.nn as nn
 
-# ============================ D05 · defense submission ============================
+# ======================== D05 · local training implementation ========================
+# Training-only counterpart to submission/blank.py; not used for platform inference.
 # Provided by defense-backend.py: DEVICE, INPUT_SIZE, _IMAGENET_MEAN/_STD, _build_resnet18, DefenseModel
-# The server only loads model.pt (_build_resnet18(pretrained=False) + strict=True); fit() is not called there.
 #
-# Defense idea (trained locally, student/train_d05.py):
+# Training data (student/train.py):
 #   positives = clean images + patches rendered by the official renderer (apply_patch, inside the bbox):
-#       * a set of gradient patches (GradientPatchAttack, various seed / init / TV / lr / iters)
+#       * gradient patches (GradientPatchAttack, various seed / init / TV / lr / iters)
 #       * synthetic noise patches (various textures)
-#       * structural patches (flat / gradient / blobs / checkerboard / stripes) — on an object they also count as an "attack"
-#       * a small fraction of free-form pasting (random position/scale/rotation) — in case of a different renderer
-#   negatives = clean images plus a few hard negatives (a crop of another natural image pasted in)
-#   ImageNet-pretrained ResNet18, fc -> 1 logit, BCEWithLogits, AdamW + cosine, flip/brightness.
+#       * structural patches (flat / gradient / blobs / checkerboard / stripes)
+#       * free-form pasting with random position, scale, and rotation
+#   negatives = clean images plus hard negatives made from natural-image crops
+#   ImageNet-pretrained ResNet18, fc -> 1 logit, BCEWithLogits, AdamW + OneCycleLR, flip/brightness.
 # ==============================================================================
 
 
@@ -120,7 +120,7 @@ class ResNet18Classifier:
 
     fit(denv, clean_images, patched_images, cfg=None):
         cfg=None  -> train on the passed clean/patched images + synthetic noise patches (free-form pasting).
-        cfg=dict  -> extended mode (local train_d05.py):
+        cfg=dict  -> extended mode (local train.py):
             "boxes": list[list[bbox]] for clean_images (target object boxes)
             "render": callable(image_hwc, bbox, patch, rng) -> (patched_hwc, params)  (official apply_patch)
             "grad_patches": np.ndarray (K,3,32,32) gradient patches

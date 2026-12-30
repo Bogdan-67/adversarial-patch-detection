@@ -2,7 +2,7 @@
 """Local D05 training with gradient patches -> submission/model.pt (state-dict-v1).
 
 Run from the student/ folder:
-    python train_d05.py --grad-patches ../patches/grad_patches.npz \
+    python train.py --grad-patches ../patches/grad_patches.npz \
         --pretrained ../weights/resnet18_imagenet.pth --epochs 10
 
 --holdout K   : validate on the last K patches, excluded from training (0 disables holdout validation)

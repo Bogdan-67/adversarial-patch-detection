@@ -2,7 +2,7 @@
 """Check model.pt "as on the server": _build_resnet18(pretrained=False) + strict=True,
 DefenseModel.predict_many, score = 0.7*BalancedAccuracy + 0.3*AUROC, threshold 0.5.
 
-    python eval_d05.py --model ../submission/model.pt --patch NAME=path.npy [--patch ...] \
+    python eval.py --model ../submission/model.pt --patch NAME=path.npy [--patch ...] \
         [--bench path/to/benchmark.npz --split hidden_test]
 By default it evaluates on defense_val from training.npz.
 """
