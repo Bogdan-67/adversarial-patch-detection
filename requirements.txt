@@ -1,0 +1,11 @@
+# Runtime dependencies for the adversarial-patch detection benchmark (baseline)
+# CPU only is enough for the attack/defense terminal scripts (detector and patch optimization are lightweight torch models)
+numpy==1.26.4  # match the preparation/validation environment
+Pillow>=9.0
+scikit-learn==1.6.1  # match the prepared sklearn version used for parameter serialization
+joblib==1.4.2  # match the version used for the baseline parameter bundle
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
+
+scipy==1.15.1  # fixed runtime dependency for sklearn parameters

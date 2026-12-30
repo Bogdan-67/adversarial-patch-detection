@@ -1,0 +1,389 @@
+{
+  "initial_sha256": "f86d692d2de241c19fb4c91394296811b1a9b12ad9745b456271d5b96ff2b0cc",
+  "blank_sha256": "e27d9e71918539636d88f27663cf2a5e10bd3f69b4cdb161e5bdf3feeee8535f",
+  "weights_sha256": "48db305e61deef0abd23082e5de069f05c4d6cdd61e8d1339d409ad82088273f",
+  "selected": {
+    "clean_strength": 2.0,
+    "ratio": 1.0,
+    "threshold": -0.5787360668182373,
+    "extra_false_positives": 1,
+    "false_positives": 0,
+    "clean_count": 30,
+    "nominal_misses": 1,
+    "nominal_count": 540,
+    "stress_misses": 0,
+    "stress_count": 180,
+    "mean_defense_score": 0.9995138888888889
+  },
+  "development": [
+    {
+      "clean_strength": 0.5,
+      "ratio": 0.25,
+      "threshold": -0.2480359971523285,
+      "extra_false_positives": 1,
+      "false_positives": 0,
+      "clean_count": 30,
+      "nominal_misses": 1,
+      "nominal_count": 540,
+      "stress_misses": 0,
+      "stress_count": 180,
+      "mean_defense_score": 0.9995138888888889
+    },
+    {
+      "clean_strength": 0.5,
+      "ratio": 0.5,
+      "threshold": -0.27413424849510193,
+      "extra_false_positives": 1,
+      "false_positives": 0,
+      "clean_count": 30,
+      "nominal_misses": 1,
+      "nominal_count": 540,
+      "stress_misses": 0,
+      "stress_count": 180,
+      "mean_defense_score": 0.9995138888888889
+    },
+    {
+      "clean_strength": 0.5,
+      "ratio": 1.0,
+      "threshold": -0.3263304829597473,
+      "extra_false_positives": 1,
+      "false_positives": 0,
+      "clean_count": 30,
+      "nominal_misses": 1,
+      "nominal_count": 540,
+      "stress_misses": 0,
+      "stress_count": 180,
+      "mean_defense_score": 0.9995138888888889
+    },
+    {
+      "clean_strength": 1.0,
+      "ratio": 0.25,
+      "threshold": -0.293293297290802,
+      "extra_false_positives": 1,
+      "false_positives": 0,
+      "clean_count": 30,
+      "nominal_misses": 1,
+      "nominal_count": 540,
+      "stress_misses": 0,
+      "stress_count": 180,
+      "mean_defense_score": 0.9995138888888889
+    },
+    {
+      "clean_strength": 1.0,
+      "ratio": 0.5,
+      "threshold": -0.36464861035346985,
+      "extra_false_positives": 1,
+      "false_positives": 0,
+      "clean_count": 30,
+      "nominal_misses": 1,
+      "nominal_count": 540,
+      "stress_misses": 0,
+      "stress_count": 180,
+      "mean_defense_score": 0.9995138888888889
+    },
+    {
+      "clean_strength": 1.0,
+      "ratio": 1.0,
+      "threshold": -0.5073594450950623,
+      "extra_false_positives": 1,
+      "false_positives": 0,
+      "clean_count": 30,
+      "nominal_misses": 1,
+      "nominal_count": 540,
+      "stress_misses": 0,
+      "stress_count": 180,
+      "mean_defense_score": 0.9995138888888889
+    },
+    {
+      "clean_strength": 2.0,
+      "ratio": 0.25,
+      "threshold": -0.2947278916835785,
+      "extra_false_positives": 1,
+      "false_positives": 0,
+      "clean_count": 30,
+      "nominal_misses": 1,
+      "nominal_count": 540,
+      "stress_misses": 0,
+      "stress_count": 180,
+      "mean_defense_score": 0.9995138888888889
+    },
+    {
+      "clean_strength": 2.0,
+      "ratio": 0.5,
+      "threshold": -0.36751800775527954,
+      "extra_false_positives": 1,
+      "false_positives": 0,
+      "clean_count": 30,
+      "nominal_misses": 1,
+      "nominal_count": 540,
+      "stress_misses": 0,
+      "stress_count": 180,
+      "mean_defense_score": 0.9995138888888889
+    },
+    {
+      "clean_strength": 2.0,
+      "ratio": 1.0,
+      "threshold": -0.5787360668182373,
+      "extra_false_positives": 1,
+      "false_positives": 0,
+      "clean_count": 30,
+      "nominal_misses": 1,
+      "nominal_count": 540,
+      "stress_misses": 0,
+      "stress_count": 180,
+      "mean_defense_score": 0.9995138888888889
+    }
+  ],
+  "regression": {
+    "control": {
+      "false_positives": 2,
+      "clean_count": 60,
+      "nominal_misses": 2,
+      "nominal_count": 1080,
+      "stress_misses": 0,
+      "stress_count": 360,
+      "mean_defense_score": 0.9878020833333334
+    },
+    "candidate": {
+      "false_positives": 2,
+      "clean_count": 60,
+      "nominal_misses": 0,
+      "nominal_count": 1080,
+      "stress_misses": 0,
+      "stress_count": 360,
+      "mean_defense_score": 0.9882916666666666
+    },
+    "changes": {
+      "removed_false_positives": 0,
+      "new_false_positives": 0,
+      "cases": {
+        "random_noise/7": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "random_noise/17": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "random_noise/27": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "checkerboard/7": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "checkerboard/17": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "checkerboard/27": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "gray_patch/7": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "gray_patch/17": {
+          "recovered": 2,
+          "new_misses": 0
+        },
+        "gray_patch/27": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "historic/7": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "historic/17": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "historic/27": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "challenge/7": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "challenge/17": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "challenge/27": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "printed/7": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "printed/17": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "printed/27": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "small_symbols/101": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "small_symbols/103": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "small_symbols/107": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "muted_symbols/101": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "muted_symbols/103": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "muted_symbols/107": {
+          "recovered": 0,
+          "new_misses": 0
+        }
+      }
+    },
+    "qualifies": true
+  },
+  "fresh_placements": {
+    "control": {
+      "false_positives": 2,
+      "clean_count": 60,
+      "nominal_misses": 0,
+      "nominal_count": 1080,
+      "stress_misses": 0,
+      "stress_count": 360,
+      "mean_defense_score": 0.9883020833333332
+    },
+    "candidate": {
+      "false_positives": 2,
+      "clean_count": 60,
+      "nominal_misses": 0,
+      "nominal_count": 1080,
+      "stress_misses": 0,
+      "stress_count": 360,
+      "mean_defense_score": 0.9883194444444444
+    },
+    "changes": {
+      "removed_false_positives": 0,
+      "new_false_positives": 0,
+      "cases": {
+        "random_noise/277": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "random_noise/281": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "random_noise/283": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "checkerboard/277": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "checkerboard/281": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "checkerboard/283": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "gray_patch/277": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "gray_patch/281": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "gray_patch/283": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "historic/277": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "historic/281": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "historic/283": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "challenge/277": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "challenge/281": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "challenge/283": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "printed/277": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "printed/281": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "printed/283": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "small_symbols/293": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "small_symbols/307": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "small_symbols/311": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "muted_symbols/293": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "muted_symbols/307": {
+          "recovered": 0,
+          "new_misses": 0
+        },
+        "muted_symbols/311": {
+          "recovered": 0,
+          "new_misses": 0
+        }
+      }
+    },
+    "qualifies": true
+  },
+  "clean_variants": {
+    "count": 240,
+    "control_fp": 15,
+    "candidate_fp": 15
+  },
+  "improved": true
+}
